@@ -2,62 +2,77 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://benfreeborn.com/</loc>
+    <lastmod>2026-10-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/journey.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/writing.html</loc>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/musings.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/questions.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/fieldwork.html</loc>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/moria.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/lost.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/china-2024-january.html</loc>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/china-help-email.html</loc>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/indonesia-2024-november.html</loc>
+    <lastmod>2026-10-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/microgreens-july-2025.html</loc>
+    <lastmod>2026-11-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/microgreens-august-2025.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/microgreens-september-2025.html</loc>
+    <lastmod>2026-08-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://benfreeborn.com/poems.html</loc>
+    <lastmod>2026-08-30</lastmod>
     <priority>0.5</priority>
   </url>
 </urlset>
